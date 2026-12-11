@@ -73,16 +73,15 @@ jobs:
       contents: read
       packages: read
     steps:
-      - name: Trivy
-        uses: aquasecurity/trivy-action@0.33.1
+      - name: Trivy (falla si hay CRITICAL)
         env:
           TRIVY_USERNAME: ${{ github.actor }}
           TRIVY_PASSWORD: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          image-ref: ${{ needs.build.outputs.image }}:${{ github.sha }}
-          severity: CRITICAL
-          exit-code: "1"
-          format: table
+        run: |
+          docker run --rm -e TRIVY_USERNAME -e TRIVY_PASSWORD \
+            aquasec/trivy:latest image \
+            --severity CRITICAL --exit-code 1 --no-progress \
+            ${{ needs.build.outputs.image }}:${{ github.sha }}
 
   deploy:
     needs: scan
