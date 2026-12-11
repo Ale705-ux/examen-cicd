@@ -2,7 +2,7 @@ from flask import Flask, jsonify
 
 app = Flask(__name__)
 
-MENSAJE = "App Flask desplegada con GitHub Actions - Alejandro Padilla"
+MENSAJE = "App Flask desplegada con GitHub Actions - Alejandro Padilla Acedo"
 
 
 @app.route("/")
