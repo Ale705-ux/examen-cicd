@@ -1,10 +1,10 @@
 # Entrega examen CI/CD - Alejandro Padilla Acedo (2º ASIR)
 
-- **Repositorio:** https://github.com/USUARIO/REPO
+- **Repositorio:** https://github.com/Ale705-ux/examen-cicd
 - **Copia en Drive:** ENLACE_DRIVE
-- **Última ejecución en verde:** https://github.com/USUARIO/REPO/actions/runs/ID
-- **Imagen GHCR (SHA):** ghcr.io/usuario/repo:SHA
-- **Aplicación:** https://app.DOMINIO  ·  https://app.DOMINIO/health
+- **Última ejecución en verde:** https://github.com/Ale705-ux/examen-cicd/actions
+- **Imagen GHCR (SHA):** ghcr.io/ale705-ux/examen-cicd:SHA
+- **Aplicación:** https://app.ereborsystems.com  ·  https://app.ereborsystems.com/health
 
 ## 1. Despliegue manual
 ![Despliegue manual con docker compose](docs/capturas/01-compose-up.png)
